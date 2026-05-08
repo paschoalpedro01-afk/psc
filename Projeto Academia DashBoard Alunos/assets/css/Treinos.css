@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+
+
+body{
+    background-color: #3b3b3b;
+    color: white;
+}
+
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+ 
+nav{
+    display: flex;
+    align-items: center;
+}
+ 
+a{
+    color: white;
+    padding: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+ 
+}
+ 
+header img{
+    width: 100px;
+    margin-left: 30px;
+ 
+}
+ 
+header nav a img{
+    width: 60px;
+    margin-left: 20px;
+}
+
+
+
+.banner{
+    height: 250px;
+    background-image: url("/img/banner-dashboard-aluno.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.texto-banner h1{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.texto-banner p{
+    color: #FF6A00;
+    font-size: 18px;
+}
+
+
+
+.area-botao{
+    text-align: center;
+
+    margin: 25px 0;
+}
+
+.area-botao button{
+    background-color: #FF6A00;
+    color: white;
+
+    border: none;
+
+    padding: 15px 30px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+
+section{
+    width: 90%;
+
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+section h2{
+    margin-bottom: 15px;
+}
+
+
+
+.cards{
+    display: flex;
+    gap: 20px;
+}
+
+.card{
+    flex: 1;
+
+    border: 1px solid gray;
+
+    height: 150px;
+
+    overflow: hidden;
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+
+.box-desafio{
+    border: 1px solid gray;
+
+    padding: 20px;
+
+    font-weight: bold;
+}
+
+
+
+.grafico{
+    border: 1px solid gray;
+
+    padding: 10px;
+}
+
+.grafico img{
+    width: 100%;
+}
+
+
+
+footer{
+    display: flex;
+    flex-direction: row;
+    height: 120px;
+    width: 100%;
+    background-color: #383838;
+    font-size: 18;
+    justify-content: space-between;
+}
+footer p{
+    margin-top: 30px;
+    max-width: 25%;
+    color: white;
+    font-family: Onest, sans-serif;
+}
